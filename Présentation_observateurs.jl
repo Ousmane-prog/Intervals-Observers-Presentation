@@ -655,7 +655,7 @@ let
 		#### Proposition:
 		Si le paire (A, C) est observable, alors il existe un vecteur de gain K tq:
 		```math
-		(\hat{S_0}):  \dot{\hat{x}} = A\hat{x} + (Bu) + K(̂C\hat{x} - y)			
+		(\hat{S_0}):  \dot{\hat{x}} = A\hat{x} + (Bu) + K(C\hat{x} - y)
 		```
 		est un observateur de $(S_0)$
 		"""
@@ -663,6 +663,78 @@ slide("Observateur de Luenberger",
 	 @htl("""
 		  $systme
 		  $Proposition
+		  """),
+	 number=6
+	 )
+end 
+
+# ╔═╡ ecfb4ed1-b777-4d06-b70e-6901a91914f8
+let 
+	systeme = md"""
+		Reprenons notre modèle : 
+		```math
+			(S_0) = \begin{cases}
+					\dot{x} = Ax + (Bu)\\ 
+					y = Cx
+			end{cases}
+		```
+		"""
+	systme = md"""
+	Reprenons le sytème  =
+	```math 
+		(S_0) =	\begin{cases}
+					\dot{x} = Ax + (Bu)\\ 
+					y = Cx 
+				\end{cases}
+	``` 
+	"""
+	
+	observateur = md"""
+		
+		```math
+			\dot{x}^{+} = Ax^{+} + (B^{+}u) + K(Cx^{+} - y)
+		```
+		```math
+			\dot{x}^{-} = Ax^{-} + (B^{-}u) + K(Cx^{-} - y)
+		```
+		"""
+slide("Construction du double Observateur",
+	 @htl("""
+		  $systme
+		  $observateur
+		  """),
+	 number=6
+	 )
+end 
+
+# ╔═╡ e850aa9a-49bf-4e52-b4a9-2be1e7310351
+let 
+	systeme = md"""
+		Pour garantir que l'erreur supérieure $e^{+} = x^{+} - x$ (respect l'erreur inférieure $e^{-} = x^{-} - x$), la dynamique de l'errur nécessite que la matrice $(A+KC)$
+		"""
+	systme = md"""
+	Reprenons le sytème  =
+	```math 
+		(S_0) =	\begin{cases}
+					\dot{x} = Ax + (Bu)\\ 
+					y = Cx 
+				\end{cases}
+	``` 
+	"""
+	
+	observateur = md"""
+		
+		```math
+			\dot{x}^{+} = Ax^{+} + (B^{+}u) + K(Cx^{+} - y)
+		```
+		```math
+			\dot{x}^{-} = Ax^{-} + (B^{-}u) + K(Cx^{-} - y)
+		```
+		"""
+slide("Les Systèmes Coopératifs",
+	 @htl("""
+		  $systeme
+		  $observateur
 		  """),
 	 number=6
 	 )
@@ -677,6 +749,16 @@ let
 			  $phrase
 			  """),
 		 number=7)
+end 
+
+# ╔═╡ 9f6347d8-44fa-4e90-a562-8ca24a4f7a8c
+let
+	observer_concept = image("images/observer_concept.png"; alt= "Concepte d'observateur")
+	slide("Observateur par intervalle",
+		 @htl("""
+			$observer_concept
+			  """),
+		  number=7)
 end 
 
 # ╔═╡ 00000000-0000-0000-0000-000000000001
@@ -952,6 +1034,9 @@ uuid = "23338594-aafe-5451-b93e-139f81909106"
 # ╟─e140e199-1483-4960-b25a-4fb98da48e30
 # ╟─05407d44-dc9c-45b9-853e-9e6ae7583e07
 # ╟─0246ffc1-7971-4fad-b056-7adb81951a70
+# ╟─ecfb4ed1-b777-4d06-b70e-6901a91914f8
+# ╟─e850aa9a-49bf-4e52-b4a9-2be1e7310351
 # ╟─30941fd1-e59f-490d-9c44-6ce8526f8113
+# ╟─9f6347d8-44fa-4e90-a562-8ca24a4f7a8c
 # ╟─00000000-0000-0000-0000-000000000001
 # ╟─00000000-0000-0000-0000-000000000002
