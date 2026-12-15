@@ -664,7 +664,7 @@ slide("Observateur de Luenberger",
 		  $systme
 		  $Proposition
 		  """),
-	 number=6
+	 number=7
 	 )
 end 
 
@@ -703,7 +703,7 @@ slide("Construction du double Observateur",
 		  $systme
 		  $observateur
 		  """),
-	 number=6
+	 number=8
 	 )
 end 
 
@@ -736,7 +736,7 @@ slide("Les Systèmes Coopératifs",
 		  $systeme
 		  $observateur
 		  """),
-	 number=6
+	 number=9
 	 )
 end 
 
@@ -748,7 +748,7 @@ let
 		 @htl("""
 			  $phrase
 			  """),
-		 number=7)
+		 number=10)
 end 
 
 # ╔═╡ 9f6347d8-44fa-4e90-a562-8ca24a4f7a8c
@@ -758,7 +758,7 @@ let
 		 @htl("""
 			$observer_concept
 			  """),
-		  number=7)
+		  number=11)
 end 
 
 # ╔═╡ 00000000-0000-0000-0000-000000000001
